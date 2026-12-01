@@ -985,7 +985,7 @@
      Libro de datos sobre el sistema solar, pensado para leer en voz alta.
      Cada planeta termina con «¿Quién sigue?» para que Chepe conteste.
      Fotos: NASA (dominio público: Apolo 8, Apolo 11, Apolo 17, Voyager 2,
-     JPL) y las fotos de los planetas que ya usan las lecciones; la
+     JPL; Venus: vista de Magellan; Voyager: ilustraciones de NASA) y las fotos de los planetas que ya usan las lecciones; la
      portada y el niño en la ventana son imágenes generadas que trajo papá.
      10c.jpg: los niños en el simulador de Marte del planetario de Salt
      Lake City (14 mar 2026), foto de la familia, sin datos EXIF ni GPS. */
@@ -1106,6 +1106,23 @@
         ]
       },
       {
+        tipo: "preguntas",
+        consigna: "Las naves que exploran.",
+        preguntas: [
+          { texto: "¿Qué nave visitó Urano y Neptuno?",
+            opciones: [
+              { texto: "Voyager 2", img: SS + "14b.jpg", ok: true },
+              { texto: "Curiosity", img: SS + "10b.jpg" }
+            ] },
+          { texto: "¿Qué llevan las naves Voyager?",
+            opciones: [
+              { texto: "Un disco de oro con sonidos de la Tierra", ok: true },
+              { texto: "Una pelota" },
+              { texto: "Un perrito" }
+            ] }
+        ]
+      },
+      {
         tipo: "ordenar",
         consigna: "Toca los planetas en orden, del más cercano al Sol al más lejano.",
         escenas: [
@@ -1152,7 +1169,9 @@
       { imagen: SS + "04b.jpg",
         texto: "Mercurio es el más rápido: da la vuelta al Sol en solo 88 días. Pero gira muy despacio: su día dura casi dos meses. Una nave llamada MESSENGER lo visitó y le tomó miles de fotos. ¿Quién sigue?" },
       { imagen: SS + "05.jpg",
-        texto: "Venus está cubierto de nubes gruesas que atrapan el calor: es el planeta más caliente. Gira tan despacio que su día es más largo que su año. ¿Quién sigue?" },
+        texto: "Venus está cubierto de nubes gruesas que atrapan el calor: es el planeta más caliente. Gira tan despacio que su día es más largo que su año." },
+      { imagen: SS + "05b.jpg",
+        texto: "Unas naves rusas llamadas Venera bajaron hasta el suelo de Venus y mandaron las primeras fotos de cómo es allá abajo. Una de ellas aguantó unas dos horas, hasta que el calor la apagó. ¿Quién sigue?" },
       { imagen: SS + "06.jpg",
         texto: "¡La Tierra! Es nuestra casa. Tiene agua, aire, plantas y animales. Es el único planeta donde sabemos que hay vida." },
       { imagen: SS + "07.jpg",
@@ -1179,6 +1198,10 @@
         texto: "Urano es azul verdoso y gira acostado, como una pelota que rueda. Su día dura 17 horas y su año, 84 de los nuestros. ¿Quién sigue?" },
       { imagen: SS + "14.jpg",
         texto: "Neptuno es el más lejano. Es azul, muy frío y tiene los vientos más fuertes. Su día dura 16 horas, pero su año dura 165 de los nuestros: ¡allá nadie cumpliría ni un año!" },
+      { imagen: SS + "14b.jpg",
+        texto: "Esta foto de Neptuno la tomó la nave Voyager 2. Salió de la Tierra en 1977 y pasó junto a Júpiter, Saturno, Urano y Neptuno. ¡Es la única que ha visitado Urano y Neptuno!" },
+      { imagen: SS + "14c.jpg",
+        texto: "Las dos naves Voyager siguen viajando, más allá de los planetas. Voyager 1 está tan lejos que su mensaje tarda un día en llegar. Llevan un disco de oro con música y saludos de la Tierra." },
       { imagen: SS + "15.jpg",
         texto: "Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno. Ocho planetas, un Sol y una Luna: nuestro vecindario en el espacio." }
     ]
