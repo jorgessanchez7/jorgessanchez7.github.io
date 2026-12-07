@@ -1166,7 +1166,110 @@
     ]
   };
 
-  window.BIBLIOTECA = [tresCerditos, liebreTortuga, leonRaton, rinRin, gotita, dinosaurios, sistemaSolar];
+  /* ============================================================
+     LIBRO - Los tres cerditos trillizos
+     Historia nueva del papá: los tres hacen casa de ladrillo y a
+     cada uno se le olvida algo (la puerta, las ventanas, la
+     chimenea). Ilustraciones generadas con IA por el papá.
+     ============================================================ */
+  var TRI  = "img/cerditos-trillizos/";
+  var TRIP = "img/cerditos-trillizos/piezas/";
+
+  var cerditosTrillizos = {
+    id: "cerditos-trillizos",
+    titulo: "Los tres cerditos trillizos",
+    autor: "Cuento inspirado por Jorge Nelson",
+    edad: "3 a 7 años",
+    resumen: "Tres casas de ladrillo, tres olvidos y un lobo que busca por dónde entrar.",
+    color: "#7cc47f",
+    portadaImagen: TRI + "03.jpg",
+    actividades: [
+      {
+        tipo: "preguntas",
+        consigna: "¿Por dónde entró el lobo? Toca la respuesta.",
+        preguntas: [
+          { texto: "¿Por dónde se metió el lobo en la casa de los girasoles?",
+            opciones: [
+              { texto: "Por la puerta",    img: TRIP + "puerta.jpg", ok: true },
+              { texto: "Por la ventana",   img: TRIP + "ventana.jpg" },
+              { texto: "Por la chimenea",  img: TRIP + "chimenea.jpg" }
+            ] },
+          { texto: "¿Por dónde se metió el lobo en la casa del columpio?",
+            opciones: [
+              { texto: "Por la puerta",    img: TRIP + "puerta.jpg" },
+              { texto: "Por la ventana",   img: TRIP + "ventana.jpg", ok: true },
+              { texto: "Por la chimenea",  img: TRIP + "chimenea.jpg" }
+            ] }
+        ]
+      },
+      {
+        tipo: "preguntas",
+        consigna: "Y la última.",
+        preguntas: [
+          { texto: "¿Por dónde quiso entrar el lobo a la casa del banquito?",
+            opciones: [
+              { texto: "Por la puerta",    img: TRIP + "puerta.jpg" },
+              { texto: "Por la ventana",   img: TRIP + "ventana.jpg" },
+              { texto: "Por la chimenea",  img: TRIP + "chimenea.jpg", ok: true }
+            ] }
+        ]
+      },
+      {
+        tipo: "ordenar",
+        consigna: "Toca las escenas en el orden del cuento.",
+        escenas: [
+          { n: 1, img: TRI + "01.jpg" }, { n: 2, img: TRI + "02.jpg" },
+          { n: 3, img: TRI + "06.jpg" }, { n: 4, img: TRI + "08.jpg" },
+          { n: 5, img: TRI + "10.jpg" }, { n: 6, img: TRI + "13.jpg" }
+        ]
+      }
+    ],
+    paginas: [
+      { imagen: TRI + "01.jpg",
+        texto: "Había una vez tres cerditos trillizos. Nacieron el mismo día, así que ninguno era el mayor ni el menor. Y a los tres les encantaba el verde. Un día le dijeron adiós a su mamá: ya estaban grandes, y cada uno iba a construir su propia casa." },
+
+      { imagen: TRI + "02.jpg",
+        texto: "Los tres escogieron ladrillos, porque los ladrillos son fuertes. Trabajaron todo el día: ladrillo y mezcla, ladrillo y mezcla, hasta llegar al techo." },
+
+      { imagen: TRI + "03.jpg",
+        texto: "Quedaron tres casitas de ladrillo, con techo verde y puerta verde. La del cerdito de camiseta negra y amarilla tenía girasoles; la del de rayas, un columpio; y la del de camisa verde, un banquito." },
+
+      { imagen: TRI + "04.jpg",
+        estribillo: ["Un día llegó el lobo a la casa de los girasoles.", "Sopló,", "y sopló,", "y la casa de ladrillo ni se movió."] },
+
+      { imagen: TRI + "05.jpg",
+        texto: "Pero al cerdito de los girasoles se le había olvidado cerrar la puerta. ¡Por ahí se metió el lobo! El cerdito salió corriendo derechito a la casa del columpio." },
+
+      { imagen: TRI + "06.jpg",
+        texto: "—¡Cierra la puerta! —gritó al llegar. Los dos hermanos cerraron la puerta y la trancaron con la mesa. Pero a ninguno de los dos se le ocurrió mirar las ventanas…" },
+
+      { imagen: TRI + "07.jpg",
+        estribillo: ["Llegó el lobo a la casa del columpio.", "Sopló,", "y sopló,", "y la casa de ladrillo ni se movió."] },
+
+      { imagen: TRI + "08.jpg",
+        texto: "Entonces el lobo vio la ventana abierta. ¡Por ahí se metió! Los dos cerditos salieron corriendo a la casa del banquito." },
+
+      { imagen: TRI + "09.jpg",
+        texto: "—¡Cierra la puerta! —dijo el de los girasoles.<br>—¡Y las ventanas! —dijo el de rayas.<br>Esta vez los tres revisaron todo juntos." },
+
+      { imagen: TRI + "10.jpg",
+        texto: "El lobo sopló y sopló, y la casa ni se movió. La puerta estaba cerrada. Las ventanas también. Entonces el lobo buscó una escalera y se subió al techo." },
+
+      { imagen: TRI + "11.jpg",
+        texto: "Adentro, los tres oyeron ruido en el techo.<br>—¡La chimenea! —dijo el de la camisa verde—. ¡A mí se me olvidó la chimenea!" },
+
+      { imagen: TRI + "12.jpg",
+        texto: "No había tiempo de taparla. Pero entre los tres pusieron al fuego una olla grande, llena de agua." },
+
+      { imagen: TRI + "13.jpg",
+        texto: "El lobo bajó por la chimenea y… ¡cataplum! Cayó en la olla de agua caliente y saltó para arriba con la cola echando humo." },
+
+      { imagen: TRI + "14.jpg",
+        texto: "Salió corriendo por el bosque y nunca más volvió. Desde ese día, los tres trillizos revisan juntos la puerta, las ventanas y la chimenea. Porque a todos se nos olvida algo, y entre hermanos nos cuidamos." }
+    ]
+  };
+
+  window.BIBLIOTECA = [tresCerditos, cerditosTrillizos, liebreTortuga, leonRaton, rinRin, gotita, dinosaurios, sistemaSolar];
 
   // Los ayudantes de dibujo quedan disponibles para las actividades
   window.DIBUJO = {
