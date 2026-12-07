@@ -112,6 +112,7 @@ section .sub { margin: 0 0 24px; color: var(--suave); }
 }
 .libro .meta span { background: #f6efe2; border-radius: 999px; padding: 3px 10px; }
 .libro .meta span.act { background: #e6f2e7; color: #2f6a3a; }
+.libro .meta span.kindle { background: #e3eef8; color: #1f5a8a; }
 
 /* ---------- rutina ---------- */
 .rutina { background: #fff; border-top: 1px solid #f0e6d5; border-bottom: 1px solid #f0e6d5; }
