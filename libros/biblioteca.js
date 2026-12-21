@@ -1310,7 +1310,209 @@
     ]
   };
 
-  window.BIBLIOTECA = [tresCerditos, cerditosTrillizos, liebreTortuga, leonRaton, rinRin, gotita, dinosaurios, sistemaSolar];
+  /* ============================================================
+     LIBRO - Los dinosaurios de verdad
+     Libro de ciencia, como el del sistema solar. Imágenes de
+     Wikimedia Commons (ilustraciones de TotalDino y fotos de
+     museo); créditos completos en creditos-dinosaurios.html.
+     ============================================================ */
+  var DC = "img/dinosaurios-ciencia/";
+
+  var dinosauriosCiencia = {
+    id: "dinosaurios-ciencia",
+    titulo: "Los dinosaurios de verdad",
+    autor: "Fósiles, huesos y huevos",
+    edad: "4 a 8 años",
+    resumen: "Cómo eran los dinosaurios, qué comían y qué les pasó.",
+    color: "#6b8e3a",
+    portadaImagen: DC + "00.jpg",
+    credito: {
+      texto: "Imágenes: Wikimedia Commons (TotalDino y otros autores) · ver créditos",
+      url: "creditos-dinosaurios.html"
+    },
+    actividades: [
+      {
+        tipo: "preguntas",
+        consigna: "Una pregunta de lo que acabamos de leer.",
+        despuesDePagina: 4,
+        preguntas: [
+          { texto: "¿Cómo sabemos que los dinosaurios existieron?",
+            opciones: [
+              { texto: "Por sus fósiles", ok: true },
+              { texto: "Porque los vieron los abuelos" },
+              { texto: "Porque salen en las películas" }
+            ] }
+        ]
+      },
+      {
+        tipo: "preguntas",
+        consigna: "Toca la respuesta.",
+        preguntas: [
+          { texto: "¿Cuál tenía tres cuernos?",
+            opciones: [
+              { texto: "Estegosaurio", img: DC + "t-estegosaurio.jpg" },
+              { texto: "Triceratops", img: DC + "t-triceratops.jpg", ok: true },
+              { texto: "Anquilosaurio", img: DC + "t-anquilosaurio.jpg" }
+            ] },
+          { texto: "¿Cuál tenía placas en la espalda?",
+            opciones: [
+              { texto: "Estegosaurio", img: DC + "t-estegosaurio.jpg", ok: true },
+              { texto: "T. rex", img: DC + "t-trex.jpg" },
+              { texto: "Brontosaurio", img: DC + "t-brontosaurio.jpg" }
+            ] }
+        ]
+      },
+      {
+        tipo: "preguntas",
+        consigna: "Toca la respuesta.",
+        preguntas: [
+          { texto: "¿Cuál era del tamaño de un pavo y tenía plumas?",
+            opciones: [
+              { texto: "Velociraptor", img: DC + "t-velociraptor.jpg", ok: true },
+              { texto: "T. rex", img: DC + "t-trex.jpg" },
+              { texto: "Triceratops", img: DC + "t-triceratops.jpg" }
+            ] },
+          { texto: "¿Cuál pasaba mucho tiempo en el agua comiendo peces?",
+            opciones: [
+              { texto: "Brontosaurio", img: DC + "t-brontosaurio.jpg" },
+              { texto: "Espinosaurio", img: DC + "t-espinosaurio.jpg", ok: true },
+              { texto: "Anquilosaurio", img: DC + "t-anquilosaurio.jpg" }
+            ] }
+        ]
+      },
+      {
+        tipo: "preguntas",
+        consigna: "Dos preguntas del final.",
+        preguntas: [
+          { texto: "¿Qué animales de hoy son dinosaurios?",
+            opciones: [
+              { texto: "Las aves", ok: true },
+              { texto: "Los perros" },
+              { texto: "Los peces" }
+            ] },
+          { texto: "¿Qué pasó hace 66 millones de años?",
+            opciones: [
+              { texto: "Un asteroide chocó contra la Tierra", ok: true },
+              { texto: "Aparecieron las primeras personas" },
+              { texto: "Nació el primer dinosaurio" }
+            ] }
+        ]
+      },
+      {
+        tipo: "preguntas",
+        consigna: "Y esta es de aquí.",
+        preguntas: [
+          { texto: "¿Dónde se encontró el Padillasaurus?",
+            opciones: [
+              { texto: "En Colombia, cerca de Villa de Leyva", ok: true },
+              { texto: "En la Luna" },
+              { texto: "En el fondo del mar" }
+            ] },
+          { texto: "El pteranodon volaba. ¿Era un dinosaurio?",
+            opciones: [
+              { texto: "No: era otro reptil que volaba", ok: true },
+              { texto: "Sí: era un dinosaurio con alas" },
+              { texto: "No: era un pájaro" }
+            ] }
+        ]
+      },
+      {
+        tipo: "preguntas",
+        consigna: "Los que volaban y los que nadaban.",
+        preguntas: [
+          { texto: "¿Cuál nadaba en el mar?",
+            opciones: [
+              { texto: "Pterodáctilo", img: DC + "t-pterodactilo.jpg" },
+              { texto: "Elasmosaurio", img: DC + "t-elasmosaurio.jpg", ok: true },
+              { texto: "Triceratops", img: DC + "t-triceratops.jpg" }
+            ] },
+          { texto: "¿Cuál volaba?",
+            opciones: [
+              { texto: "Pterodáctilo", img: DC + "t-pterodactilo.jpg", ok: true },
+              { texto: "Elasmosaurio", img: DC + "t-elasmosaurio.jpg" },
+              { texto: "Anquilosaurio", img: DC + "t-anquilosaurio.jpg" }
+            ] }
+        ]
+      },
+      {
+        tipo: "ordenar",
+        consigna: "Toca los dinosaurios del más pequeño al más grande.",
+        escenas: [
+          { n: 1, img: DC + "o-velociraptor.jpg" }, { n: 2, img: DC + "o-triceratops.jpg" },
+          { n: 3, img: DC + "o-trex.jpg" },         { n: 4, img: DC + "o-brontosaurio.jpg" }
+        ]
+      },
+      {
+        tipo: "palabras",
+        consigna: "La cajita de palabras. Toca una tarjeta para oírla.",
+        tarjetas: [
+          { palabra: "CUERNOS", img: DC + "p-cuernos.jpg" },
+          { palabra: "PLACAS",  img: DC + "p-placas.jpg" },
+          { palabra: "PLUMAS",  img: DC + "p-plumas.jpg" },
+          { palabra: "DIENTES", img: DC + "p-dientes.jpg" },
+          { palabra: "FÓSIL",   img: DC + "p-fosil.jpg" },
+          { palabra: "HUEVO",   img: DC + "p-huevo.jpg" }
+        ]
+      }
+    ],
+    paginas: [
+      { imagen: DC + "01.jpg",
+        texto: "Esta es Sue, el esqueleto de un Tyrannosaurus rex. Los dinosaurios eran reptiles, primos de los cocodrilos. Pero no eran como las lagartijas: caminaban con las patas derechas, debajo del cuerpo." },
+
+      { imagen: DC + "02.jpg",
+        texto: "Los dinosaurios vivieron en la Tierra muchísimos años: desde hace unos 230 millones de años hasta hace 66 millones de años. En ese tiempo todavía no había personas. Ni una." },
+
+      { imagen: DC + "03.jpg",
+        texto: "¿Cómo sabemos que existieron? Por los fósiles: huesos que, con millones de años, se volvieron piedra. En esta pared de un museo hay cientos de huesos de dinosaurio. Las personas que los estudian se llaman paleontólogos." },
+
+      { imagen: DC + "04.jpg",
+        texto: "Unos comían carne y otros comían plantas, y los dientes nos lo cuentan. El T. rex tenía dientes grandes y filudos, como cuchillos. El triceratops tenía un pico, como el de un loro, para cortar plantas." },
+
+      { imagen: DC + "05.jpg",
+        texto: "El Tyrannosaurus rex fue uno de los carnívoros más grandes de la Tierra. Medía como un bus y pesaba más que un elefante. Sus dientes eran del tamaño de un plátano, pero sus brazos eran cortitos." },
+
+      { imagen: DC + "06.jpg",
+        texto: "Triceratops quiere decir «cara con tres cuernos»: dos largos encima de los ojos y uno corto en la nariz. Detrás de la cabeza tenía un escudo de hueso. Comía plantas y vivió en la misma época que el T. rex." },
+
+      { imagen: DC + "07.jpg",
+        texto: "El brontosaurio, como el del cuento de Chepe, tenía el cuello y la cola larguísimos. Medía unos 22 metros, casi como dos buses, y con ese cuello alcanzaba las hojas de los árboles más altos." },
+
+      { imagen: DC + "08.jpg",
+        texto: "El estegosaurio tenía placas en la espalda y cuatro púas en la cola para defenderse. Vivió muchísimo antes que el T. rex: entre los dos pasó más tiempo que entre el T. rex y nosotros." },
+
+      { imagen: DC + "09.jpg",
+        texto: "El anquilosaurio estaba cubierto de placas de hueso, como una armadura. En la punta de la cola tenía un mazo de hueso para defenderse." },
+
+      { imagen: DC + "10.jpg",
+        texto: "El velociraptor no era grande como en las películas: era más o menos del tamaño de un pavo. Tenía plumas, corría rápido y tenía una garra curva en cada pata." },
+
+      { imagen: DC + "11.jpg",
+        texto: "El espinosaurio tenía una vela enorme en la espalda y un hocico largo, como el de un cocodrilo. Pasaba mucho tiempo en el agua y comía peces. Era todavía más largo que el T. rex." },
+
+      { imagen: DC + "12.jpg",
+        texto: "Los dinosaurios nacían de huevos, como los pollitos. Estos son huevos de dinosaurio de verdad, que se volvieron piedra. Están en un museo de China." },
+
+      { imagen: DC + "13.jpg",
+        texto: "Maiasaura quiere decir «buena mamá lagarto». Se encontraron sus nidos con huevos y con bebés, y parece que las mamás cuidaban a sus crías mientras crecían." },
+
+      { imagen: DC + "14.jpg",
+        texto: "El Archaeopteryx tenía plumas y alas, pero también dientes y garras. A la derecha está su fósil. Los científicos descubrieron algo increíble: las aves son dinosaurios. ¡Las palomas y las gallinas son los dinosaurios de hoy!" },
+
+      { imagen: DC + "15.jpg",
+        texto: "En el cielo volaban los pterosaurios. El pterodáctilo era pequeño, con alas de un metro. El pteranodon tenía alas de más de seis metros. Muchos les dicen dinosaurios, pero no lo eran: eran sus primos, otros reptiles." },
+
+      { imagen: DC + "16.jpg",
+        texto: "En el mar nadaban los plesiosaurios. El elasmosaurio tenía un cuello larguísimo, ¡más largo que todo el resto de su cuerpo! Tampoco eran dinosaurios. Y en Villa de Leyva se encontró uno de sus parientes, el Callawayasaurus." },
+
+      { imagen: DC + "17.jpg",
+        texto: "¡En Colombia también hubo dinosaurios! Cerca de Villa de Leyva encontraron estos huesos de la espalda y de la cola. Son del Padillasaurus, un dinosaurio de cuello largo que vivió hace unos 130 millones de años." },
+
+      { imagen: DC + "18.jpg",
+        texto: "Hace 66 millones de años, una roca gigante del espacio, un asteroide, chocó contra la Tierra, donde hoy está México. El clima cambió y los dinosaurios grandes se acabaron. Pero algunos sobrevivieron: los pájaros." }
+    ]
+  };
+
+  window.BIBLIOTECA = [tresCerditos, cerditosTrillizos, liebreTortuga, leonRaton, rinRin, gotita, dinosaurios, dinosauriosCiencia, sistemaSolar];
 
   // Los ayudantes de dibujo quedan disponibles para las actividades
   window.DIBUJO = {
