@@ -1512,7 +1512,146 @@
     ]
   };
 
-  window.BIBLIOTECA = [tresCerditos, cerditosTrillizos, liebreTortuga, leonRaton, rinRin, gotita, dinosaurios, dinosauriosCiencia, sistemaSolar];
+  /* ============================================================
+     LIBRO - La bacteria de la barriga (H. pylori)
+     Para explicarles a los niños el tratamiento de toda la familia.
+     Ilustraciones generadas con IA por el papá (sin fotos de la
+     familia); fotos de Wikimedia Commons en las págs. 3 y 12.
+     ============================================================ */
+  var HP = "img/bacteria-barriga/";
+
+  var bacteriaBarriga = {
+    id: "bacteria-barriga",
+    titulo: "La bacteria de la barriga",
+    autor: "Lo hacemos todos juntos",
+    edad: "3 a 8 años",
+    resumen: "Por qué toda la familia toma la medicina al mismo tiempo, aunque sepa feo.",
+    color: "#d9776b",
+    portadaImagen: HP + "00.jpg",
+    credito: {
+      texto: "Ilustraciones generadas con IA · fotos: Wikimedia Commons · ver créditos",
+      url: "creditos-bacteria.html"
+    },
+    actividades: [
+      {
+        tipo: "preguntas",
+        consigna: "Una pregunta de lo que acabamos de leer.",
+        despuesDePagina: 8,
+        preguntas: [
+          { texto: "¿Por qué tomamos la medicina todos al mismo tiempo?",
+            opciones: [
+              { texto: "Para que nadie le vuelva a pasar la bacteria a los demás", ok: true },
+              { texto: "Porque sabe muy rico" },
+              { texto: "Porque a todos nos duele la barriga" }
+            ] }
+        ]
+      },
+      {
+        tipo: "preguntas",
+        consigna: "Toca la respuesta.",
+        preguntas: [
+          { texto: "¿Qué hacemos después de ir al baño?",
+            opciones: [
+              { texto: "Lavarnos las manos con jabón", img: HP + "t-manos.jpg", ok: true },
+              { texto: "Comer yogur", img: HP + "t-yogur.jpg" },
+              { texto: "Salir a jugar", img: HP + "t-jugar.jpg" }
+            ] },
+          { texto: "Se cayó un pan al piso. ¿Qué hacemos?",
+            opciones: [
+              { texto: "No nos lo comemos", ok: true },
+              { texto: "Nos lo comemos rapidito" },
+              { texto: "Le soplamos y nos lo comemos" }
+            ] }
+        ]
+      },
+      {
+        tipo: "preguntas",
+        consigna: "Dos preguntas más.",
+        preguntas: [
+          { texto: "¿Hasta cuándo tomamos la medicina?",
+            opciones: [
+              { texto: "Todos los días, hasta el último", ok: true },
+              { texto: "Hasta que deje de saber feo" },
+              { texto: "Solo cuando nos duela" }
+            ] },
+          { texto: "Si a mí no me duele nada, ¿tengo que tomarla?",
+            opciones: [
+              { texto: "Sí, para cuidar a mamá", ok: true },
+              { texto: "No, solo la toma mamá" },
+              { texto: "Solo un día" }
+            ] }
+        ]
+      },
+      {
+        tipo: "ordenar",
+        consigna: "Toca los pasos para lavarse las manos, en orden.",
+        escenas: [
+          { n: 1, img: HP + "o-manos1.jpg" }, { n: 2, img: HP + "o-manos2.jpg" },
+          { n: 3, img: HP + "o-manos3.jpg" }, { n: 4, img: HP + "o-manos4.jpg" }
+        ]
+      },
+      {
+        tipo: "palabras",
+        consigna: "La cajita de palabras. Toca una tarjeta para oírla.",
+        tarjetas: [
+          { palabra: "MAMÁ",  img: HP + "p-mama.jpg" },
+          { palabra: "PAPÁ",  img: HP + "p-papa.jpg" },
+          { palabra: "AGUA",  img: HP + "p-agua.jpg" },
+          { palabra: "JABÓN", img: HP + "p-jabon.jpg" },
+          { palabra: "YOGUR", img: HP + "p-yogur.jpg" },
+          { palabra: "MIEL",  img: HP + "p-miel.jpg" }
+        ]
+      }
+    ],
+    paginas: [
+      { imagen: HP + "01.jpg",
+        texto: "En nuestra casa se metió un bichito tan chiquito que no se ve. Es una bacteria y se llama Helicobacter pylori. Los doctores le dicen H. pylori." },
+
+      { imagen: HP + "02.jpg",
+        texto: "Las bacterias están en todas partes. Muchas son buenas: viven en la barriga y nos ayudan, como las del yogur. Pero la H. pylori no es de las buenas." },
+
+      { imagen: HP + "03.jpg",
+        texto: "Así se ve con un microscopio muy, muy potente. Tiene forma de espiral y unas colitas para moverse. Vive en el estómago, pegada a la pared, escondida." },
+
+      { imagen: HP + "04.jpg",
+        texto: "A papá y a los niños no nos duele nada. Jugamos, corremos y comemos como siempre. La bacteria está ahí, pero quietecita." },
+
+      { imagen: HP + "05.jpg",
+        texto: "Pero a mamá sí le hace daño. Le irrita el estómago y le duele la barriga. Por eso la cuidamos mucho." },
+
+      { imagen: HP + "06.jpg",
+        texto: "La bacteria pasa de una persona a otra por la boca: cuando tomamos del mismo vaso, cuando comemos sin lavarnos las manos o cuando nos comemos algo que se cayó al piso." },
+
+      { imagen: HP + "07.jpg",
+        texto: "—¿Y si a mí no me duele? —preguntó el más chiquito.<br>—Aunque no te duela, la bacteria se esconde en tu barriga y se la puede volver a pasar a mamá. Tú también cuidas a mamá." },
+
+      { imagen: HP + "08.jpg",
+        texto: "Por eso la medicina la tomamos todos, al mismo tiempo. Si uno solo se queda con la bacteria, se la vuelve a pasar a los demás. ¡Salud!" },
+
+      { imagen: HP + "09.jpg",
+        texto: "Son tres medicinas. La amoxicilina y el metronidazol sacan la bacteria. El omeprazol baja el ácido de la barriga, para que las otras dos funcionen mejor." },
+
+      { imagen: HP + "10.jpg",
+        texto: "A veces sabe feo. Pero es rapidito: un trago, y después un poquito de gaseosa, de yogur o de miel. ¡Y ya pasó!" },
+
+      { imagen: HP + "11.jpg",
+        texto: "Cada vez que la tomamos, pegamos una estrella. Hay que tomarla todos los días hasta el último, aunque no duela nada. Si paramos antes, la bacteria se queda escondida." },
+
+      { imagen: HP + "12.jpg",
+        texto: "Para que la bacteria no vuelva: manos con agua y jabón después de ir al baño y antes de comer. ¡Frotando bien, con espuma!" },
+
+      { imagen: HP + "13.jpg",
+        texto: "Bajamos la cadena con la tapa cerrada. Cada uno con su vaso, su cuchara y su cepillo de dientes. Y lo que se cae al piso no va a la boca." },
+
+      { imagen: HP + "14.jpg",
+        texto: "Cuando terminemos la medicina y pasen unas semanas, el doctor nos hará un examen para ver si la bacteria se fue." },
+
+      { imagen: HP + "15.jpg",
+        texto: "Lo hacemos por mamá. Lo hacemos todos juntos. ¡Somos un equipo!" }
+    ]
+  };
+
+  window.BIBLIOTECA = [tresCerditos, cerditosTrillizos, liebreTortuga, leonRaton, rinRin, gotita, dinosaurios, dinosauriosCiencia, sistemaSolar, bacteriaBarriga];
 
   // Los ayudantes de dibujo quedan disponibles para las actividades
   window.DIBUJO = {
