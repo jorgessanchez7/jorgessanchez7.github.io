@@ -1435,6 +1435,24 @@
         ]
       },
       {
+        tipo: "preguntas",
+        consigna: "Los dinosaurios de Utah.",
+        preguntas: [
+          { texto: "¿Cuál es el dinosaurio oficial de Utah?",
+            opciones: [
+              { texto: "Utahraptor", img: DC + "t-utahraptor.jpg", ok: true },
+              { texto: "T. rex", img: DC + "t-trex.jpg" },
+              { texto: "Triceratops", img: DC + "t-triceratops.jpg" }
+            ] },
+          { texto: "¿Cuál es el fósil oficial de Utah?",
+            opciones: [
+              { texto: "Estegosaurio", img: DC + "t-estegosaurio.jpg" },
+              { texto: "Allosaurus", img: DC + "t-alosaurio.jpg", ok: true },
+              { texto: "Brontosaurio", img: DC + "t-brontosaurio.jpg" }
+            ] }
+        ]
+      },
+      {
         tipo: "ordenar",
         consigna: "Toca los dinosaurios del más pequeño al más grande.",
         escenas: [
@@ -1463,7 +1481,7 @@
         texto: "Los dinosaurios vivieron en la Tierra muchísimos años: desde hace unos 230 millones de años hasta hace 66 millones de años. En ese tiempo todavía no había personas. Ni una." },
 
       { imagen: DC + "03.jpg",
-        texto: "¿Cómo sabemos que existieron? Por los fósiles: huesos que, con millones de años, se volvieron piedra. En esta pared de un museo hay cientos de huesos de dinosaurio. Las personas que los estudian se llaman paleontólogos." },
+        texto: "¿Cómo sabemos que existieron? Por los fósiles: huesos que, con millones de años, se volvieron piedra. Esta pared llena de huesos está aquí en Utah. Las personas que los estudian se llaman paleontólogos." },
 
       { imagen: DC + "04.jpg",
         texto: "Unos comían carne y otros comían plantas, y los dientes nos lo cuentan. El T. rex tenía dientes grandes y filudos, como cuchillos. El triceratops tenía un pico, como el de un loro, para cortar plantas." },
@@ -1505,9 +1523,18 @@
         texto: "En el mar nadaban los plesiosaurios. El elasmosaurio tenía un cuello larguísimo, ¡más largo que todo el resto de su cuerpo! Tampoco eran dinosaurios. Y en Villa de Leyva se encontró uno de sus parientes, el Callawayasaurus." },
 
       { imagen: DC + "17.jpg",
-        texto: "¡En Colombia también hubo dinosaurios! Cerca de Villa de Leyva encontraron estos huesos de la espalda y de la cola. Son del Padillasaurus, un dinosaurio de cuello largo que vivió hace unos 130 millones de años." },
+        texto: "¡En Colombia también hubo dinosaurios! Cerca de Villa de Leyva encontraron estos huesos del Padillasaurus, un dinosaurio de cuello largo que vivió hace unos 130 millones de años." },
 
       { imagen: DC + "18.jpg",
+        texto: "¡Aquí en Utah también hubo muchísimos dinosaurios! El fósil oficial de Utah es el Allosaurus, un carnívoro más antiguo que el T. rex. En una sola cantera de Utah se han encontrado más de 12.000 huesos." },
+
+      { imagen: DC + "19.jpg",
+        texto: "El dinosaurio oficial de Utah es el Utahraptor. Era primo del velociraptor, pero muchísimo más grande: medía unos 6 o 7 metros, más que un carro, y tenía plumas y una garra enorme en cada pata." },
+
+      { imagen: DC + "20.jpg",
+        texto: "En el sur de Utah vivían dinosaurios con cuernos, como este Utahceratops. Su vecino, el Kosmoceratops, ¡tenía 15 cuernos y espinas en la cabeza! Está en el Museo de Historia Natural de Utah." },
+
+      { imagen: DC + "21.jpg",
         texto: "Hace 66 millones de años, una roca gigante del espacio, un asteroide, chocó contra la Tierra, donde hoy está México. El clima cambió y los dinosaurios grandes se acabaron. Pero algunos sobrevivieron: los pájaros." }
     ]
   };
@@ -1583,6 +1610,24 @@
         ]
       },
       {
+        tipo: "preguntas",
+        consigna: "Cómo se toma la medicina.",
+        preguntas: [
+          { texto: "¿Cómo nos tomamos la medicina?",
+            opciones: [
+              { texto: "Rapidito, de un solo trago", ok: true },
+              { texto: "Despacito, dejándola en la boca" },
+              { texto: "La escupimos" }
+            ] },
+          { texto: "¿Qué pasa si escupimos la medicina?",
+            opciones: [
+              { texto: "No sirve, y la bacteria se queda", ok: true },
+              { texto: "No pasa nada" },
+              { texto: "La bacteria se va más rápido" }
+            ] }
+        ]
+      },
+      {
         tipo: "ordenar",
         consigna: "Toca los pasos para lavarse las manos, en orden.",
         escenas: [
@@ -1617,13 +1662,13 @@
         texto: "A papá y a los niños no nos duele nada. Jugamos, corremos y comemos como siempre. La bacteria está ahí, pero quietecita." },
 
       { imagen: HP + "05.jpg",
-        texto: "Pero a mamá sí le hace daño. Le irrita el estómago y le duele la barriga. Por eso la cuidamos mucho." },
+        texto: "Pero a mamá sí le hace daño. Le irrita el estómago y le duele mucho la barriga. A mamá le duele de verdad. Por eso es tan importante que todos tomemos la medicina." },
 
       { imagen: HP + "06.jpg",
         texto: "La bacteria pasa de una persona a otra por la boca: cuando tomamos del mismo vaso, cuando comemos sin lavarnos las manos o cuando nos comemos algo que se cayó al piso." },
 
       { imagen: HP + "07.jpg",
-        texto: "—¿Y si a mí no me duele? —preguntó el más chiquito.<br>—Aunque no te duela, la bacteria se esconde en tu barriga y se la puede volver a pasar a mamá. Tú también cuidas a mamá." },
+        texto: "—¿Y si a mí no me duele? —preguntó el más chiquito.<br>—A ti no, pero a mamá sí, y mucho. La bacteria se esconde en tu barriga y se la puede volver a pasar. Si te tomas la medicina, cuidas a mamá." },
 
       { imagen: HP + "08.jpg",
         texto: "Por eso la medicina la tomamos todos, al mismo tiempo. Si uno solo se queda con la bacteria, se la vuelve a pasar a los demás. ¡Salud!" },
@@ -1632,7 +1677,7 @@
         texto: "Son tres medicinas. La amoxicilina y el metronidazol sacan la bacteria. El omeprazol baja el ácido de la barriga, para que las otras dos funcionen mejor." },
 
       { imagen: HP + "10.jpg",
-        texto: "A veces sabe feo. Pero es rapidito: un trago, y después un poquito de gaseosa, de yogur o de miel. ¡Y ya pasó!" },
+        texto: "Sabe feo, pero hay que tomarla rapidito, de un solo trago, por amarga que sea. ¡Y nunca escupirla! Lo que se escupe no sirve. Después, un poquito de gaseosa, yogur o miel." },
 
       { imagen: HP + "11.jpg",
         texto: "Cada vez que la tomamos, pegamos una estrella. Hay que tomarla todos los días hasta el último, aunque no duela nada. Si paramos antes, la bacteria se queda escondida." },
@@ -1641,7 +1686,7 @@
         texto: "Para que la bacteria no vuelva: manos con agua y jabón después de ir al baño y antes de comer. ¡Frotando bien, con espuma!" },
 
       { imagen: HP + "13.jpg",
-        texto: "Bajamos la cadena con la tapa cerrada. Cada uno con su vaso, su cuchara y su cepillo de dientes. Y lo que se cae al piso no va a la boca." },
+        texto: "Bajamos la cadena con la tapa cerrada. Cada uno con su vaso, su cuchara y su cepillo de dientes. No escupimos en el piso de la casa. Y lo que se cae al piso no va a la boca." },
 
       { imagen: HP + "14.jpg",
         texto: "Cuando terminemos la medicina y pasen unas semanas, el doctor nos hará un examen para ver si la bacteria se fue." },
